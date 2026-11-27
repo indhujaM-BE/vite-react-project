@@ -1,9 +1,13 @@
-import {BrowserRouter,Routes,Route}from "react-router-dom";
+import {BrowserRouter,Routes,Route,Link}from "react-router-dom";
 import Home from "./Page/Home";
 import About from "./Page/About";
 export default function Mainpage(){
     return(
         <BrowserRouter>
+        <nav>
+            <Link to="/">Home</Link>{" | "}
+            <Link to="/about">About</Link>
+        </nav>
         <Routes>
             <Route path="/" element={<Home/>}/>
             <Route path="/about" element={<About/>}/>
