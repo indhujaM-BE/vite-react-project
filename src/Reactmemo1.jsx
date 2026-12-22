@@ -1,0 +1,6 @@
+import {memo}from "react";
+function Reactmemo1({name}){
+    console.log("Child rendered");
+    return<h1>{name}</h1>
+}
+export default memo(Reactmemo1);

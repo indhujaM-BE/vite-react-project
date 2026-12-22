@@ -5,10 +5,13 @@ import { createRoot } from 'react-dom/client'
 import '../node_modules/bootstrap/dist/css/bootstrap.min.css'
 import '../node_modules/bootstrap/dist/js/bootstrap.bundle.js'
 // import C_UpdateCalculator from './Class_components/C_UpdateCalculator.jsx'
-import Simplecalculator from './Function_component/Simplecalculator.jsx'
+// import Simplecalculator from './Function_component/Simplecalculator.jsx'
+// import Reactmemo from './Reactmemo.jsx'
+import Mainpage from './mainpage.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-    <Simplecalculator />
+    <Mainpage/>
+
   </StrictMode>
 )
